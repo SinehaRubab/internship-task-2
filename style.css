@@ -1,0 +1,195 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f3f3f3;
+    color: black
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #082f58, #00C4FF);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+header p {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECTION STYLES */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto  auto 40px auto;
+}
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+#about p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    
+}
+
+/* SKILLS */
+.skills-container {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.skill-name {
+    flex: 1 0 140px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #082d55;
+}
+
+.progres {
+    flex: 3;
+    background: #ddd;
+    height: 22px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progres > div {
+    background: #082d55;
+    height: 100%;
+    width: 0;
+    border-radius: 12px;
+    transition: width 1s ease;
+    color: white;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+    user-select: none;
+}
+
+/* PROJECTS */
+.project {
+    margin-bottom: 30px;
+    text-align: center;
+}
+.project img {
+    width: 100%;
+    max-width: 700px;  /* Optional max width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.project h3 {
+    margin-top: 10px;
+}
+
+/* CONTACT FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+form input:focus, form textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+form button {
+    padding: 10px;
+    background: #007BFF;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+form button:hover {
+    background: #0056b3;
+}
+
+/* FOOTER */
+footer {
+     background: linear-gradient(to right, #082f58, #00C4FF);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer p {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+footer a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
+footer a:hover {
+    color: #00C4FF;
+}
+section h2{
+    color: #082d55;
+    
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    .skill-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .skill-name {
+        margin-bottom: 5px;
+    }
+    .progres {
+        width: 100%;
+    }
+}
